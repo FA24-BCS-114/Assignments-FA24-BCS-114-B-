@@ -1,0 +1,30 @@
+name: veritas_reg_114
+description: "VeritasReg 114 — Offline-First University Registrar & Student Management System (FA24-BCS-114)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.6.0
+  flutter_riverpod: ^2.5.1
+  sqflite: ^2.4.1
+  sqflite_common_ffi: ^2.3.4
+  path: ^1.9.0
+  connectivity_plus: ^6.1.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
